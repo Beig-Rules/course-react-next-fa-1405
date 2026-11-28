@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دوره ریاکت و نکست فارسی | از صفر تا اشتغال</title>
+<style>
+:root { --bg:#0a0a0a; --fg:#f5f5f5; --muted:#888; }
+body.light { --bg:#fafafa; --fg:#111; --muted:#555; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--fg);line-height:1.7}
+.container{max-width:960px;margin:0 auto;padding:2rem 1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid #333}
+.hero{text-align:center;padding:4rem 0}
+h1{font-size:2.6rem;margin-bottom:1rem}
+.price{font-size:2rem;font-weight:700;margin:1.5rem 0}
+.btn{background:var(--fg);color:var(--bg);padding:0.9rem 2.2rem;text-decoration:none;border-radius:4px;font-weight:600;display:inline-block}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin:2rem 0}
+.card{border:1px solid #333;padding:1.2rem;border-radius:6px}
+footer{text-align:center;padding:2rem;color:var(--muted);border-top:1px solid #333}
+#theme{background:none;border:1px solid var(--fg);color:var(--fg);padding:.4rem .8rem;cursor:pointer;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>آکادمی ریاکت فارسی</strong>
+<button id="theme">روشن</button>
+</header>
+<section class="hero">
+<h1>دوره جامع ریاکت + نکست.جی‌اس</h1>
+<p>از مفاهیم پایه تا ساخت پروژه‌های واقعی و آمادگی برای بازار کار</p>
+<div class="price">۱,۴۹۰,۰۰۰ تومان</div>
+<a href="#enroll" class="btn">ثبت‌نام و خرید</a>
+</section>
+<section>
+<h2>چه چیز یاد می‌گیرید؟</h2>
+<div class="features">
+<div class="card"><h3>React 19</h3><p>هوک‌ها، کانتکست، پرفورمنس</p></div>
+<div class="card"><h3>Next.js</h3><p>App Router، SSR، استقرار</p></div>
+<div class="card"><h3>پروژه واقعی</h3><p>ساخت داشبورد و API</p></div>
+<div class="card"><h3>پشتیبانی شغل</h3><p>رزومه، مصاحبه، پورتفولیو</p></div>
+</div>
+</section>
+<section id="enroll">
+<h2>ثبت‌نام</h2>
+<p>ظرفیت محدود. پس از پرداخت دسترسی فوری فعال می‌شود.</p>
+<a href="https://t.me/beig_rules" class="btn" style="margin-top:1rem">تماس در تلگرام</a>
+</section>
+<footer>&copy; ۱۴۰۵ آکادمی ریاکت فارسی</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=()=>{document.body.classList.toggle('light');document.getElementById('theme').textContent=document.body.classList.contains('light')?'تیره':'روشن';}
+</script>
+</body>
+</html>
